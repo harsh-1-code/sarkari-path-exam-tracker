@@ -1,0 +1,762 @@
+[
+  {
+    "name": "GATE 2027",
+    "org": "IIT Madras · MoE / NCB",
+    "category": "Engineering & GATE",
+    "eligibilityType": "final",
+    "eligibility": "3rd year or higher B.Tech/B.E. students and graduates; no age limit.",
+    "timeline": "Exam: 6–7, 13–14 & 20–21 Feb 2027 · Result: 19 Mar 2027",
+    "month": "Feb 2027",
+    "nextDate": "2027-02-06",
+    "status": "tentative",
+    "tags": [
+      "30 papers",
+      "3-year score",
+      "PSU / PG"
+    ],
+    "link": "https://gate2027.iitm.ac.in/",
+    "info": "https://gate2027.iitm.ac.in/eligibility-criteria",
+    "note": "The core score for IIT/IISc admissions, some PSU shortlists, BARC and research routes."
+  },
+  {
+    "name": "BARC OCES / DGFS 2027",
+    "org": "Bhabha Atomic Research Centre · DAE",
+    "category": "Engineering & GATE",
+    "eligibilityType": "final",
+    "eligibility": "B.E./B.Tech. in CE, CH, CS, EC, EE, IN, ME or MT with 60%; 2026–27 final-result-awaiting candidates may apply.",
+    "timeline": "Apply by: 12 Jan 2027 · CBT: 13–14 Mar 2027 · Interviews: May–Jun 2027",
+    "month": "Jan 2027",
+    "nextDate": "2027-01-12",
+    "status": "tentative",
+    "tags": [
+      "60% marks",
+      "CBT + GATE",
+      "Group-A route"
+    ],
+    "link": "https://www.barcocexam.in/",
+    "info": "https://barc.gov.in/careers/vacancy30.pdf",
+    "note": "Scientific Officer route; GATE 2025/26/27 or BARC CBT can screen candidates."
+  },
+  {
+    "name": "IIT Hyderabad M.Tech / PG",
+    "org": "Indian Institute of Technology Hyderabad",
+    "category": "Engineering & GATE",
+    "eligibilityType": "subject",
+    "eligibility": "Usually B.E./B.Tech. with First Class + relevant GATE; department-specific rules apply. Final-year students need the degree by admission.",
+    "timeline": "Main July intake: usually spring application · January RA intake: seasonal",
+    "month": "Mar–Apr 2027",
+    "nextDate": "2027-03-01",
+    "status": "annual",
+    "tags": [
+      "GATE",
+      "COAP",
+      "M.Tech"
+    ],
+    "link": "https://iith.ac.in/pgadmissions/",
+    "info": "https://iith.ac.in/academics/post-graduate/",
+    "note": "Includes regular, research assistantship, sponsored and self-sponsored modes."
+  },
+  {
+    "name": "PSU recruitment through GATE",
+    "org": "NTPC · IOCL · ONGC · POWERGRID · GAIL · BHEL · HPCL · NLC and others",
+    "category": "PSU & Technical",
+    "eligibilityType": "subject",
+    "eligibility": "B.E./B.Tech. branch, marks, age and GATE paper must match each PSU notification; final-year acceptance varies.",
+    "timeline": "Vacancies are released independently, commonly after GATE results: Mar–Aug",
+    "month": "Mar–Aug 2027",
+    "nextDate": "2027-03-20",
+    "status": "annual",
+    "tags": [
+      "GATE score",
+      "branch-specific",
+      "vacancy-based"
+    ],
+    "link": "https://gate2027.iitm.ac.in/opportunities.html",
+    "info": "https://www.ntpc.co.in/careers",
+    "note": "GATE qualification never guarantees a PSU job; apply to each PSU separately."
+  },
+  {
+    "name": "ISRO Scientist / Engineer SC",
+    "org": "Indian Space Research Organisation · DoS",
+    "category": "PSU & Technical",
+    "eligibilityType": "subject",
+    "eligibility": "B.E./B.Tech. or equivalent, commonly 65% / 6.84 CGPA; GATE-based or written-test recruitment depends on the notice.",
+    "timeline": "No fixed annual date; watch ISRO Careers for centre-wise openings",
+    "month": "Watchlist",
+    "nextDate": "2027-04-01",
+    "status": "watch",
+    "tags": [
+      "65% common norm",
+      "GATE / test",
+      "technical"
+    ],
+    "link": "https://www.isro.gov.in/ISRO_EN/CareerOpportunities.html",
+    "info": "https://www.isro.gov.in/Norms_recruit_career_prospects.html",
+    "note": "Not one single yearly exam; ISRO opens Scientist/Engineer recruitment when vacancies arise."
+  },
+  {
+    "name": "DRDO RAC Scientist B",
+    "org": "Recruitment & Assessment Centre · Ministry of Defence",
+    "category": "PSU & Technical",
+    "eligibilityType": "subject",
+    "eligibility": "First-class engineering degree in the notified discipline plus valid GATE score; final-year rules are notification-specific.",
+    "timeline": "Vacancy-based; watch RAC advertisements and Employment News",
+    "month": "Watchlist",
+    "nextDate": "2027-05-01",
+    "status": "watch",
+    "tags": [
+      "GATE",
+      "Scientist B",
+      "Group-A"
+    ],
+    "link": "https://rac.gov.in/",
+    "info": "https://rac.gov.in/download/GATEpublicNotice2026.pdf",
+    "note": "RAC has stated that Scientist B recruitment may use valid GATE score and/or written test/interview."
+  },
+  {
+    "name": "NIC Scientist B / Scientific Officer",
+    "org": "National Informatics Centre · MeitY",
+    "category": "PSU & Technical",
+    "eligibilityType": "subject",
+    "eligibility": "Usually B.E./B.Tech. in notified CS/IT/ECE/related discipline; marks, age and selection mode follow the advertisement.",
+    "timeline": "Vacancy-based; check NIC Recruitment portal",
+    "month": "Watchlist",
+    "nextDate": "2027-06-01",
+    "status": "watch",
+    "tags": [
+      "CS / IT",
+      "MeitY",
+      "technical"
+    ],
+    "link": "https://recruitment.nic.in/",
+    "info": "https://recruitment.nic.in/RISOFFER/Pages/LoginHomePage.php?cmd=160",
+    "note": "NIC does not run a guaranteed annual exam; only the live notification is authoritative."
+  },
+  {
+    "name": "UPSC Engineering Services (ESE / IES)",
+    "org": "Union Public Service Commission",
+    "category": "UPSC",
+    "eligibilityType": "subject",
+    "eligibility": "Engineering degree in Civil, Mechanical, Electrical or Electronics & Telecommunication; final-year candidates must satisfy proof rules.",
+    "timeline": "2027: notification 16 Sep 2026 · exam 31 Jan 2027",
+    "month": "Jan 2027",
+    "nextDate": "2027-01-31",
+    "status": "confirmed",
+    "tags": [
+      "technical services",
+      "4 branches",
+      "UPSC"
+    ],
+    "link": "https://www.upsc.gov.in/active-examinations/",
+    "info": "https://cms.upsc.gov.in/examination-calendar/",
+    "note": "One of the clearest engineering-specific Group-A exams."
+  },
+  {
+    "name": "UPSC Civil Services (CSE)",
+    "org": "Union Public Service Commission",
+    "category": "UPSC",
+    "eligibilityType": "degree",
+    "eligibility": "Any recognized graduate degree; final-year candidates can apply provisionally subject to UPSC proof rules.",
+    "timeline": "2027: notification 13 Jan 2027 · Prelims 23 May 2027",
+    "month": "May 2027",
+    "nextDate": "2027-05-23",
+    "status": "confirmed",
+    "tags": [
+      "IAS / IPS",
+      "any degree",
+      "prelims + mains"
+    ],
+    "link": "https://www.upsc.gov.in/active-examinations/",
+    "info": "https://cms.upsc.gov.in/examination-calendar/",
+    "note": "Engineering background is valid; no engineering subject paper is required."
+  },
+  {
+    "name": "UPSC Indian Forest Service (IFoS)",
+    "org": "Union Public Service Commission",
+    "category": "UPSC",
+    "eligibilityType": "subject",
+    "eligibility": "Degree with specified science subjects or Bachelor of Engineering; final-year proof rules apply.",
+    "timeline": "2027: notification 13 Jan 2027 · Prelims 23 May 2027",
+    "month": "May 2027",
+    "nextDate": "2027-05-23",
+    "status": "confirmed",
+    "tags": [
+      "forest service",
+      "engineering eligible",
+      "CSE prelims"
+    ],
+    "link": "https://www.upsc.gov.in/active-examinations/",
+    "info": "https://cms.upsc.gov.in/examination-calendar/",
+    "note": "Prelims is through the CSE paper; IFoS has a separate mains and subject eligibility."
+  },
+  {
+    "name": "UPSC CAPF (Assistant Commandants)",
+    "org": "Union Public Service Commission",
+    "category": "Defence & Uniformed",
+    "eligibilityType": "degree",
+    "eligibility": "Bachelor’s degree; final-year candidates may apply subject to the notification and physical standards.",
+    "timeline": "Annual window: notification around Feb · exam usually Jul",
+    "month": "Jul 2027",
+    "nextDate": "2027-07-01",
+    "status": "annual",
+    "tags": [
+      "Group-A",
+      "physical test",
+      "degree"
+    ],
+    "link": "https://www.upsc.gov.in/active-examinations/",
+    "info": "https://cms.upsc.gov.in/examination-calendar/",
+    "note": "BSF, CRPF, CISF, ITBP and SSB Assistant Commandant route."
+  },
+  {
+    "name": "UPSC CDS",
+    "org": "Union Public Service Commission",
+    "category": "Defence & Uniformed",
+    "eligibilityType": "degree",
+    "eligibility": "Graduate degree for IMA/OTA; engineering degree for Indian Naval Academy and Air Force Academy routes, with age/service rules.",
+    "timeline": "CDS I 2027: exam 11 Apr 2027 · CDS II: usually Sep",
+    "month": "Apr 2027",
+    "nextDate": "2027-04-11",
+    "status": "confirmed",
+    "tags": [
+      "officer entry",
+      "defence",
+      "physical"
+    ],
+    "link": "https://www.upsc.gov.in/active-examinations/",
+    "info": "https://cms.upsc.gov.in/examination-calendar/",
+    "note": "Final-year eligibility and academy-specific engineering rules must be checked in the notice."
+  },
+  {
+    "name": "AFCAT",
+    "org": "Indian Air Force",
+    "category": "Defence & Uniformed",
+    "eligibilityType": "subject",
+    "eligibility": "Graduate entries; technical branch generally needs engineering degree and specified Physics/Maths background, with age and medical rules.",
+    "timeline": "Usually two cycles: Feb and Aug exams · applications a few weeks before",
+    "month": "Feb / Aug 2027",
+    "nextDate": "2027-02-01",
+    "status": "annual",
+    "tags": [
+      "Air Force",
+      "technical branch",
+      "twice yearly"
+    ],
+    "link": "https://careerindianairforce.cdac.in/",
+    "info": "https://afcat.cdac.in/",
+    "note": "B.Tech is especially relevant for AFCAT technical and weapon systems branches."
+  },
+  {
+    "name": "Indian Navy SSC / Technical Entries",
+    "org": "Join Indian Navy",
+    "category": "Defence & Uniformed",
+    "eligibilityType": "subject",
+    "eligibility": "B.E./B.Tech. branch, marks and gender/entry rules vary; final-year engineering candidates are often invited for specific entries.",
+    "timeline": "Entries release through the year; watch official join portal",
+    "month": "Rolling",
+    "nextDate": "2027-03-15",
+    "status": "annual",
+    "tags": [
+      "technical officer",
+      "SSB",
+      "branch-specific"
+    ],
+    "link": "https://www.joinindiannavy.gov.in/",
+    "info": "https://www.joinindiannavy.gov.in/en/careers-jobs.html",
+    "note": "Recruitment is entry-based rather than one common written exam."
+  },
+  {
+    "name": "SSC Combined Graduate Level (CGL)",
+    "org": "Staff Selection Commission",
+    "category": "SSC & Central",
+    "eligibilityType": "degree",
+    "eligibility": "Bachelor’s degree for most posts; final-year candidates must possess the qualification by the cutoff date in the notice.",
+    "timeline": "2026 calendar: ad Mar–Apr · Tier-I May–Jun; next cycle usually annual",
+    "month": "May–Jun 2027",
+    "nextDate": "2027-05-15",
+    "status": "annual",
+    "tags": [
+      "any degree",
+      "Tier-I + II",
+      "central posts"
+    ],
+    "link": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "info": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "note": "A strong generalist route for ASO, Inspector, Auditor and related posts."
+  },
+  {
+    "name": "SSC Junior Engineer (JE)",
+    "org": "Staff Selection Commission",
+    "category": "SSC & Central",
+    "eligibilityType": "subject",
+    "eligibility": "Engineering degree or diploma in notified Civil, Mechanical or Electrical discipline; post-wise rules apply.",
+    "timeline": "2026 calendar: ad Mar–Apr · Paper-I May–Jun; next cycle usually annual",
+    "month": "May–Jun 2027",
+    "nextDate": "2027-05-15",
+    "status": "annual",
+    "tags": [
+      "CE / ME / EE",
+      "technical",
+      "SSC"
+    ],
+    "link": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "info": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "note": "B.Tech final-year candidates should check whether the degree must be held by application or document-verification date."
+  },
+  {
+    "name": "SSC CPO Sub-Inspector",
+    "org": "Staff Selection Commission",
+    "category": "SSC & Central",
+    "eligibilityType": "degree",
+    "eligibility": "Bachelor’s degree; final-year and physical/medical conditions follow the notification.",
+    "timeline": "2026 calendar: ad May–Jun · exam Oct–Nov; next cycle annual",
+    "month": "Oct–Nov 2027",
+    "nextDate": "2027-10-01",
+    "status": "annual",
+    "tags": [
+      "Delhi Police",
+      "CAPF",
+      "physical"
+    ],
+    "link": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "info": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "note": "Graduate route with computer test, physical standards and medical stages."
+  },
+  {
+    "name": "SSC Selection Post (Graduate posts)",
+    "org": "Staff Selection Commission",
+    "category": "SSC & Central",
+    "eligibilityType": "subject",
+    "eligibility": "Qualification is post-specific; many graduate-level posts accept B.E./B.Tech, but the subject/branch must match.",
+    "timeline": "2026 calendar: ad Mar–Apr · exam May–Jul; next cycle annual",
+    "month": "May–Jul 2027",
+    "nextDate": "2027-06-01",
+    "status": "annual",
+    "tags": [
+      "post-specific",
+      "central govt",
+      "CBE"
+    ],
+    "link": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "info": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "note": "Use the post code and qualification table—“graduate level” is not a blanket eligibility."
+  },
+  {
+    "name": "IBPS PO / MT",
+    "org": "Institute of Banking Personnel Selection",
+    "category": "Banking & Insurance",
+    "eligibilityType": "degree",
+    "eligibility": "Any graduation degree; final-year/result-awaiting acceptance is notification-specific.",
+    "timeline": "2026–27: Prelims 22–23 Aug 2026 · Mains 4 Oct 2026; next cycle usually Aug–Oct",
+    "month": "Aug–Oct 2027",
+    "nextDate": "2027-08-22",
+    "status": "annual",
+    "tags": [
+      "PSB officer",
+      "any degree",
+      "pre + mains"
+    ],
+    "link": "https://www.ibps.in/crp-po-mt/",
+    "info": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "note": "B.Tech graduates are eligible as general graduates; no engineering syllabus advantage is required."
+  },
+  {
+    "name": "IBPS Specialist Officer (IT Officer)",
+    "org": "Institute of Banking Personnel Selection",
+    "category": "Banking & Insurance",
+    "eligibilityType": "subject",
+    "eligibility": "Four-year engineering/technology degree in CS, IT, ECE, EEE, Electronics, Instrumentation or related notified discipline.",
+    "timeline": "2026–27: Prelims 29 Aug 2026 · Mains 1 Nov 2026; next cycle usually Aug–Nov",
+    "month": "Aug–Nov 2027",
+    "nextDate": "2027-08-29",
+    "status": "annual",
+    "tags": [
+      "IT Officer",
+      "branch-specific",
+      "PSB"
+    ],
+    "link": "https://www.ibps.in/crp-specialist-officers/",
+    "info": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "note": "One of the most direct banking routes for CS/IT/ECE/EE and related B.Tech branches."
+  },
+  {
+    "name": "IBPS RRB Officer Scale I",
+    "org": "Institute of Banking Personnel Selection",
+    "category": "Banking & Insurance",
+    "eligibilityType": "degree",
+    "eligibility": "Bachelor’s degree in any discipline; local language and age rules apply.",
+    "timeline": "2026–27: Prelims 21–22 Nov 2026 · Mains 20 Dec 2026; next cycle annual",
+    "month": "Nov–Dec 2027",
+    "nextDate": "2027-11-21",
+    "status": "annual",
+    "tags": [
+      "RRB officer",
+      "any degree",
+      "regional bank"
+    ],
+    "link": "https://www.ibps.in/crp-rrb/",
+    "info": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
+    "note": "Engineering graduates can apply; confirm the state language requirement."
+  },
+  {
+    "name": "SBI Probationary Officer",
+    "org": "State Bank of India",
+    "category": "Banking & Insurance",
+    "eligibilityType": "degree",
+    "eligibility": "Graduation in any discipline; final-year provisional candidates may be allowed under the notification.",
+    "timeline": "Usually one cycle: notification around Sep–Dec · exam around Nov–Jan",
+    "month": "Nov 2027–Jan 2028",
+    "nextDate": "2027-11-01",
+    "status": "annual",
+    "tags": [
+      "SBI",
+      "any degree",
+      "officer"
+    ],
+    "link": "https://sbi.co.in/web/careers",
+    "info": "https://sbi.co.in/web/careers",
+    "note": "Track SBI Careers directly; dates are not guaranteed until the advertisement is live."
+  },
+  {
+    "name": "SBI Junior Associate (Clerk)",
+    "org": "State Bank of India",
+    "category": "Banking & Insurance",
+    "eligibilityType": "degree",
+    "eligibility": "Graduation in any discipline; local language and age rules apply.",
+    "timeline": "Usually notification around Sep–Dec · prelims/main after application",
+    "month": "Dec 2027–Feb 2028",
+    "nextDate": "2027-12-01",
+    "status": "annual",
+    "tags": [
+      "SBI",
+      "clerical",
+      "any degree"
+    ],
+    "link": "https://sbi.co.in/web/careers",
+    "info": "https://sbi.co.in/web/careers",
+    "note": "Good generalist option; the job is not technical despite a B.Tech degree."
+  },
+  {
+    "name": "RBI Grade B",
+    "org": "Reserve Bank of India",
+    "category": "Banking & Insurance",
+    "eligibilityType": "degree",
+    "eligibility": "Graduation with prescribed marks for General; specialised streams have different qualifications.",
+    "timeline": "Usually notification Apr–May · Phase-I around Jun/Jul",
+    "month": "Jun–Jul 2027",
+    "nextDate": "2027-06-15",
+    "status": "annual",
+    "tags": [
+      "central bank",
+      "Grade B",
+      "Phase I + II"
+    ],
+    "link": "https://opportunities.rbi.org.in/",
+    "info": "https://opportunities.rbi.org.in/",
+    "note": "Engineering graduates may target the General stream; verify marks and age criteria."
+  },
+  {
+    "name": "NABARD Grade A",
+    "org": "National Bank for Agriculture and Rural Development",
+    "category": "Banking & Insurance",
+    "eligibilityType": "subject",
+    "eligibility": "General stream accepts a bachelor’s degree with prescribed marks; specialist streams have branch-specific rules.",
+    "timeline": "Usually notification around Jul–Sep · exam a few weeks later",
+    "month": "Sep–Oct 2027",
+    "nextDate": "2027-09-15",
+    "status": "annual",
+    "tags": [
+      "Grade A",
+      "general / specialist",
+      "Phase I + II"
+    ],
+    "link": "https://www.nabard.org/careers-notices1.aspx",
+    "info": "https://www.nabard.org/careers-notices1.aspx",
+    "note": "Check the live advertisement for General vs Computer/Engineering-related specialist posts."
+  },
+  {
+    "name": "SEBI Grade A",
+    "org": "Securities and Exchange Board of India",
+    "category": "Banking & Insurance",
+    "eligibilityType": "subject",
+    "eligibility": "General, Legal, IT, Engineering and other streams have separate educational criteria; B.Tech is relevant mainly to IT/engineering posts.",
+    "timeline": "Vacancy-based; often notification in spring/summer",
+    "month": "Watchlist",
+    "nextDate": "2027-06-15",
+    "status": "watch",
+    "tags": [
+      "regulator",
+      "IT stream",
+      "Grade A"
+    ],
+    "link": "https://www.sebi.gov.in/careers.html",
+    "info": "https://www.sebi.gov.in/careers.html",
+    "note": "Not an annual guaranteed exam; treat the next cycle as a watchlist until SEBI posts a notice."
+  },
+  {
+    "name": "LIC AAO / ADO",
+    "org": "Life Insurance Corporation of India",
+    "category": "Banking & Insurance",
+    "eligibilityType": "degree",
+    "eligibility": "AAO general accepts graduation; specialist/technical posts have separate qualification rules.",
+    "timeline": "Vacancy-based; notification commonly appears every few years",
+    "month": "Watchlist",
+    "nextDate": "2027-07-01",
+    "status": "watch",
+    "tags": [
+      "insurance",
+      "officer",
+      "vacancy-based"
+    ],
+    "link": "https://licindia.in/careers",
+    "info": "https://licindia.in/careers",
+    "note": "Use only the LIC career notice; coaching sites often recycle old dates."
+  },
+  {
+    "name": "Railway RRB NTPC (Graduate)",
+    "org": "Railway Recruitment Boards",
+    "category": "Railways",
+    "eligibilityType": "degree",
+    "eligibility": "Graduate-level posts require a recognized degree; post-wise typing, CBAT and age rules apply.",
+    "timeline": "Large vacancy notifications are irregular; monitor the RRB regional portals",
+    "month": "Watchlist",
+    "nextDate": "2027-04-15",
+    "status": "watch",
+    "tags": [
+      "graduate posts",
+      "railway",
+      "CBT"
+    ],
+    "link": "https://www.rrbapply.gov.in/",
+    "info": "https://indianrailways.gov.in/",
+    "note": "No fixed annual calendar; the central application portal and regional RRB notices control dates."
+  },
+  {
+    "name": "Railway RRB JE",
+    "org": "Railway Recruitment Boards",
+    "category": "Railways",
+    "eligibilityType": "subject",
+    "eligibility": "Three-year diploma or engineering degree in a notified discipline; final-year rules depend on the CEN.",
+    "timeline": "Vacancy-based; check RRB CEN notifications",
+    "month": "Watchlist",
+    "nextDate": "2027-05-01",
+    "status": "watch",
+    "tags": [
+      "technical",
+      "JE",
+      "railway"
+    ],
+    "link": "https://www.rrbapply.gov.in/",
+    "info": "https://indianrailways.gov.in/",
+    "note": "Engineering degree may qualify for JE posts but never assume a branch match."
+  },
+  {
+    "name": "RRB ALP / Technician",
+    "org": "Railway Recruitment Boards",
+    "category": "Railways",
+    "eligibilityType": "lower",
+    "eligibility": "Many posts accept ITI/diploma/engineering as specified; medical standards are important.",
+    "timeline": "Vacancy-based; no reliable annual date",
+    "month": "Watchlist",
+    "nextDate": "2027-07-01",
+    "status": "watch",
+    "tags": [
+      "technical",
+      "CBT",
+      "medical"
+    ],
+    "link": "https://www.rrbapply.gov.in/",
+    "info": "https://indianrailways.gov.in/",
+    "note": "Included because a B.Tech may be eligible for selected posts, though it is not a graduate-only route."
+  },
+  {
+    "name": "CSIR-UGC NET (JRF only for B.Tech)",
+    "org": "NTA · Council of Scientific & Industrial Research",
+    "category": "Research & NET",
+    "eligibilityType": "final",
+    "eligibility": "A 4-year/8-semester B.E./B.S./B.Tech final-year or completed candidate can target JRF under the current rule; 75% aggregate is the general benchmark, with relaxation.",
+    "timeline": "Usually twice yearly: June and December cycles",
+    "month": "Jun / Dec 2027",
+    "nextDate": "2027-06-01",
+    "status": "annual",
+    "tags": [
+      "JRF only",
+      "4-year degree",
+      "science"
+    ],
+    "link": "https://csirnet.nta.ac.in/",
+    "info": "https://csirnet.nta.ac.in/images/infomration-bulletin-of-csir-june-2025.pdf",
+    "note": "B.Tech alone does not make you eligible for Assistant Professor through CSIR-NET; this route is for JRF / PhD entry."
+  },
+  {
+    "name": "UGC-NET",
+    "org": "NTA · University Grants Commission",
+    "category": "Research & NET",
+    "eligibilityType": "pg",
+    "eligibility": "Normally requires a Master’s degree with prescribed marks; B.Tech alone is not enough for the standard route.",
+    "timeline": "Twice yearly: June and December",
+    "month": "Jun / Dec 2027",
+    "nextDate": "2027-06-15",
+    "status": "annual",
+    "tags": [
+      "requires PG",
+      "Assistant Professor",
+      "JRF"
+    ],
+    "link": "https://ugcnet.nta.ac.in/",
+    "info": "https://ugcnet.nta.ac.in/",
+    "note": "Keep this in the tracker as a future option after M.Tech/M.E./M.Sc./other qualifying PG."
+  },
+  {
+    "name": "TIFR Graduate School (GS-2027)",
+    "org": "Tata Institute of Fundamental Research",
+    "category": "Research & NET",
+    "eligibilityType": "subject",
+    "eligibility": "B.Tech/BE can be eligible for selected I-PhD/PhD subject boards; 4-year degree, marks and subject fit vary by programme.",
+    "timeline": "GS-2027 test: 13 Dec 2026 · next cycle typically Sep–Dec",
+    "month": "Dec 2027",
+    "nextDate": "2027-12-13",
+    "status": "annual",
+    "tags": [
+      "PhD / I-PhD",
+      "subject board",
+      "research"
+    ],
+    "link": "https://www.tifr.res.in/academics/gs_admissions.php",
+    "info": "https://www.tifr.res.in/academics/eligibility.php",
+    "note": "TIFR Hyderabad and other centres have different subject-board pathways; check the eligibility table."
+  },
+  {
+    "name": "JEST",
+    "org": "IISER Berhampur · participating institutes",
+    "category": "Research & NET",
+    "eligibilityType": "subject",
+    "eligibility": "The test itself has no single degree gate; admission eligibility is institute/program-specific. B.Tech may fit selected Physics/TCS programmes.",
+    "timeline": "JEST 2027 exam: 28 Feb 2027 · application opening: TBA",
+    "month": "Feb 2027",
+    "nextDate": "2027-02-28",
+    "status": "confirmed",
+    "tags": [
+      "Physics / TCS",
+      "PhD",
+      "institute-specific"
+    ],
+    "link": "https://www.jest.org.in/",
+    "info": "https://www.jest.org.in/eligibility",
+    "note": "A screening test, not a direct government job exam. Verify the participating institute’s criteria."
+  },
+  {
+    "name": "UGC / CSIR research admissions after M.Tech",
+    "org": "Central universities, IITs, IISc and national labs",
+    "category": "Research & NET",
+    "eligibilityType": "pg",
+    "eligibility": "Usually M.Tech/M.E./M.Sc. or an accepted 4-year degree with institute-specific marks and test criteria.",
+    "timeline": "Rolling institute notifications: commonly Oct–Apr",
+    "month": "Oct 2027–Apr 2028",
+    "nextDate": "2027-10-01",
+    "status": "annual",
+    "tags": [
+      "PhD",
+      "institute test",
+      "research"
+    ],
+    "link": "https://www.ugc.gov.in/",
+    "info": "https://www.tifr.res.in/academics/gs_admissions.php",
+    "note": "This is a route family; each institute’s official admissions page is the source of truth."
+  },
+  {
+    "name": "State PSC Group A / B",
+    "org": "State Public Service Commissions",
+    "category": "State & Local",
+    "eligibilityType": "degree",
+    "eligibility": "Most general posts accept any graduate degree; state domicile, language and age rules vary.",
+    "timeline": "Annual but irregular; track your state PSC notification calendar",
+    "month": "State-wise",
+    "nextDate": "2027-04-01",
+    "status": "annual",
+    "tags": [
+      "state govt",
+      "generalist",
+      "PSC"
+    ],
+    "link": "https://upsc.gov.in/examinations/active-exams",
+    "info": "https://www.india.gov.in/my-government/state-governments",
+    "note": "Examples: MPPSC, UPPSC, BPSC, RPSC, MPSC, TNPSC, KPSC, WBPSC, APPSC, TSPSC."
+  },
+  {
+    "name": "State AE / JE technical exams",
+    "org": "State departments, PWD, irrigation, electricity boards",
+    "category": "State & Local",
+    "eligibilityType": "subject",
+    "eligibility": "B.E./B.Tech or diploma in the notified branch; some posts require state registration or domicile.",
+    "timeline": "Vacancy-based; follow PSC, state SSC and department portals",
+    "month": "State-wise",
+    "nextDate": "2027-05-01",
+    "status": "watch",
+    "tags": [
+      "AE / JE",
+      "technical",
+      "state govt"
+    ],
+    "link": "https://www.india.gov.in/my-government/state-governments",
+    "info": "https://www.ncs.gov.in/",
+    "note": "High-value route for Civil, Mechanical, Electrical and Electronics branches; dates cannot be centralized reliably."
+  },
+  {
+    "name": "State Police SI / technical posts",
+    "org": "State police recruitment boards / PSCs",
+    "category": "State & Local",
+    "eligibilityType": "degree",
+    "eligibility": "Graduate degree for SI in many states; physical, language, domicile and age rules vary.",
+    "timeline": "Irregular state cycles; follow the state police recruitment board",
+    "month": "State-wise",
+    "nextDate": "2027-06-01",
+    "status": "watch",
+    "tags": [
+      "SI",
+      "physical",
+      "state govt"
+    ],
+    "link": "https://www.india.gov.in/my-government/state-governments",
+    "info": "https://www.ncs.gov.in/",
+    "note": "Included as a family because eligibility and dates differ too much by state for one national date."
+  },
+  {
+    "name": "CTET / State TET (future teaching route)",
+    "org": "CBSE / state education boards",
+    "category": "Teaching",
+    "eligibilityType": "pg",
+    "eligibility": "B.Tech alone is usually not enough; teacher-training qualification such as B.Ed./D.El.Ed. and subject rules apply.",
+    "timeline": "CTET is generally periodic; state TET calendars vary",
+    "month": "Periodic",
+    "nextDate": "2027-07-01",
+    "status": "annual",
+    "tags": [
+      "B.Ed usually",
+      "teaching",
+      "eligibility gate"
+    ],
+    "link": "https://ctet.nic.in/",
+    "info": "https://ctet.nic.in/",
+    "note": "Kept here so you do not confuse “graduate” with “eligible for teaching recruitment”."
+  },
+  {
+    "name": "UPSC IES / ISS",
+    "org": "Union Public Service Commission",
+    "category": "UPSC",
+    "eligibilityType": "pg",
+    "eligibility": "Economics/Statistics degree requirements; B.Tech alone is normally not the intended qualification.",
+    "timeline": "Annual UPSC calendar: notification around Feb · exam around Jun",
+    "month": "Jun 2027",
+    "nextDate": "2027-06-18",
+    "status": "annual",
+    "tags": [
+      "specialist",
+      "not B.Tech alone",
+      "UPSC"
+    ],
+    "link": "https://upsc.gov.in/examination-calendar",
+    "info": "https://upsc.gov.in/examination-calendar",
+    "note": "Included as a boundary marker: check subject eligibility before spending preparation time."
+  }
+]

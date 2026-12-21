@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Sarkari Path — B.Tech Government Exam Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Sarkari Path home">
+        <span class="brand-mark">SP</span>
+        <span><strong>Sarkari Path</strong><small>B.Tech exam tracker</small></span>
+      </a>
+      <div class="topbar-right">
+        <span class="freshness"><span class="pulse"></span>Updated 21 Dec 2026</span>
+        <a class="text-link" href="#method">How this works</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">India · final-year B.Tech · government opportunities</div>
+          <h1>Find your next <span>government exam.</span></h1>
+          <p>One clean shortlist of national exams, PSU routes, research institutes, banks and technical recruitment that a B.Tech student can realistically target.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#tracker">Explore exams <span>↓</span></a>
+            <button class="button quiet" id="finalYearShortcut">Show final-year friendly</button>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-orb"><span>27</span><small>target<br />cycles</small></div>
+          <div class="mini-card mini-card-one"><span class="mini-dot green"></span>GATE → PSU</div>
+          <div class="mini-card mini-card-two"><span class="mini-dot yellow"></span>Research</div>
+          <div class="mini-card mini-card-three"><span class="mini-dot blue"></span>Banking</div>
+        </div>
+      </section>
+
+      <section class="notice-strip">
+        <span class="notice-icon">i</span>
+        <p><strong>Read this first:</strong> final-year eligibility can depend on the result/degree cutoff in the notification. Dates marked “expected” or “annual” are planning windows, not official announcements.</p>
+        <a href="#method">Source policy →</a>
+      </section>
+
+      <section class="stats" id="stats"></section>
+
+      <section class="tracker-section" id="tracker">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">The shortlist</div>
+            <h2>Choose a route, then choose an exam.</h2>
+          </div>
+          <div class="view-switcher" role="group" aria-label="View mode">
+            <button class="view-btn active" data-view="cards">Cards</button>
+            <button class="view-btn" data-view="timeline">Timeline</button>
+          </div>
+        </div>
+
+        <div class="filter-panel">
+          <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Search GATE, BARC, RBI, ISRO…" autocomplete="off" /></label>
+          <label><span class="sr-only">Category</span><select id="categoryFilter"><option value="all">All categories</option></select></label>
+          <label><span class="sr-only">Eligibility</span><select id="eligibilityFilter"><option value="all">Any eligibility</option><option value="final">Final-year friendly</option><option value="degree">Degree by cutoff</option><option value="subject">Subject / branch specific</option><option value="pg">Requires PG / higher study</option><option value="lower">Also open with lower qualification</option></select></label>
+          <label><span class="sr-only">Status</span><select id="statusFilter"><option value="all">Any schedule status</option><option value="confirmed">Official date</option><option value="tentative">Official tentative</option><option value="annual">Annual window</option><option value="watch">Watchlist</option></select></label>
+          <button class="reset-btn" id="resetFilters">Reset</button>
+        </div>
+
+        <div class="filter-summary"><span id="resultCount"></span><span class="legend"><i class="legend-dot green"></i> final-year route <i class="legend-dot yellow"></i> verify cutoff <i class="legend-dot violet"></i> PG / subject gate</span></div>
+        <div id="cardsView" class="cards-grid"></div>
+        <div id="timelineView" class="timeline-view hidden"></div>
+        <div id="emptyState" class="empty-state hidden"><div>⌁</div><h3>No matching exams</h3><p>Try a broader search or clear one of the filters.</p></div>
+      </section>
+
+      <section class="quick-guide">
+        <div class="section-heading compact"><div><div class="eyebrow">A practical starting point</div><h2>Build your 12-month plan.</h2></div></div>
+        <div class="route-grid">
+          <article><span class="route-number">01</span><h3>Keep GATE central</h3><p>One score can open IIT/IISc PG admissions, several PSU shortlists, BARC screening and some research routes.</p><a href="#tracker" data-route="GATE">View GATE routes ↗</a></article>
+          <article><span class="route-number">02</span><h3>Add one generalist exam</h3><p>UPSC CSE, SSC CGL, IBPS PO and RBI Grade B reward broad aptitude more than a specific engineering branch.</p><a href="#tracker" data-route="generalist">View generalist routes ↗</a></article>
+          <article><span class="route-number">03</span><h3>Keep research specific</h3><p>TIFR, JEST and CSIR-NET can be excellent, but each has a subject-board or higher-study condition.</p><a href="#tracker" data-route="research">View research routes ↗</a></article>
+        </div>
+      </section>
+
+      <section class="method" id="method">
+        <div class="method-copy"><div class="eyebrow">Scope & source policy</div><h2>Useful breadth, honest labels.</h2><p>This tracker covers the major national and recurring routes a B.Tech final-year student in India can target. State PSC, AE/JE and department-specific vacancies are included as watchlists because every state and notification changes the rules.</p></div>
+        <div class="method-points"><div><span>✓</span><p><strong>Official first</strong><br />Every card links to the recruiting body or official exam portal.</p></div><div><span>✓</span><p><strong>Eligibility is not a promise</strong><br />Check branch, age, marks, medical and cutoff-date rules before applying.</p></div><div><span>✓</span><p><strong>Dates have a confidence label</strong><br />Confirmed, official tentative, annual window or watchlist.</p></div></div>
+      </section>
+    </main>
+
+    <footer><span>Built for focused preparation.</span><span>Verify the live notification before paying any fee.</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
